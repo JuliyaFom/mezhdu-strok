@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Между строк</title>
+<meta name="theme-color" content="#491525">
+<link rel="icon" href="icons/192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="star" d="M0 -9 Q1 -1 6 0 Q1 1 0 9 Q-1 1 -6 0 Q-1 -1 0 -9" fill="currentColor" stroke="none"/>
+<g id="corner" fill="none" stroke="currentColor" stroke-width=".9"><path d="M2 50V2H50M2 31Q25 31 18 15C12 6 5 19 14 19M31 2Q31 25 15 18M2 2L27 27M7 39Q8 25 24 24Q25 8 39 7"/><use href="#star" transform="translate(30 30) scale(.5)"/></g>
+</defs></svg>
+<div class="texture"><svg width="100%" height="100%"><rect width="100%" height="100%" filter="url(#grain)"/></svg></div>
+<header><div class="brand"><span>✦</span> Между строк <span>✦</span></div></header>
+<main></main>
+<footer>Литературный день начинается в 04:00<br><span id="offline" role="status">Проверяем автономный режим…</span></footer>
+<nav aria-label="Разделы"></nav>
+<template id="moon">
+<svg class="moon" viewBox="0 0 240 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1">
+<defs><pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V3"/></pattern></defs>
+<path d="M126 12A35 35 0 1 0 153 59A31 31 0 0 1 126 12Z" fill="url(#hatch)" stroke-width="1.5"/>
+<path d="M117 17Q87 45 119 69M108 22Q81 47 112 71M99 28Q79 50 106 71"/>
+<use href="#star" transform="translate(139 32) scale(1.6)"/><use href="#star" x="164" y="46"/><use href="#star" x="75" y="38"/><use href="#star" x="52" y="61"/><use href="#star" x="184" y="24"/>
+<path d="M6 76H99M35 81H92M52 86H78M14 76Q21 68 33 70Q42 60 59 68Q74 49 90 72M34 75Q42 69 57 73Q73 59 84 73M132 83H230M150 88H209M162 93H191M144 82Q150 68 164 72Q176 48 195 69Q208 66 217 82M158 79Q168 72 176 77Q190 64 205 79"/>
+<g stroke-width="2.6" stroke-linecap="round"><path d="M52 28h0M90 13h0M63 48h0M165 16h0M188 49h0M206 37h0M126 50h0"/></g>
+</svg></template>
+<script src="catalog.js"></script>
+<script src="oracle.js"></script>
+<script src="backup.js"></script>
+<script src="app.js"></script>
+<script src="pwa.js"></script>
+</body></html>
